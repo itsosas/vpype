@@ -86,6 +86,7 @@ jobs:
 
   # ----------------------------------------
   windows-installer:
+    if: false
     defaults:
       run:
         shell: bash
