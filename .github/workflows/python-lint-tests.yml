@@ -75,7 +75,7 @@ jobs:
           test_report_reference_svg/**/*
         if-no-files-found: ignore
     - name: Upload coverage to Codecov
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
         file: ./coverage.xml
