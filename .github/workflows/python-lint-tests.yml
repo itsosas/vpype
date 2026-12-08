@@ -3,10 +3,12 @@ name: CI
 on:
   push:
     branches:
+    - rq2-baseline
       - master
       - release/*
   pull_request:
     branches:
+    - rq2-baseline
       - master
       - release/*
 
